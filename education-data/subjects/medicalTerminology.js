@@ -1,0 +1,35 @@
+export const medicalTerminologyDocs = [
+  {
+    id: 'kb-term-guide',
+    subject: 'Medical Terminology & Procedures',
+    title: 'Decoding Medical Terminology: Prefixes, Roots, Suffixes & Study Guide',
+    approvedBy: 'MediConnect Clinical Editorial Board',
+    keywords: [
+      'terminology',
+      'medical terms',
+      'prefix',
+      'suffix',
+      'root word',
+      'itis',
+      'ectomy',
+      'brady',
+      'tachy',
+      'cardio',
+      'neuro',
+      'procedure',
+      'medical student',
+      'glossary',
+      'चिकित्सा शब्दावली',
+      'ವೈದ್ಯಕೀಯ ಪದಗಳು',
+    ],
+    summary:
+      'Simple framework for breaking down complex medical words using Greek and Latin prefixes, roots, and suffixes, plus common clinical diagnostic procedures.',
+    content: [
+      'How Medical Words Are Built: Most medical terms combine up to three parts—a Prefix (beginning: amount, location, or speed), a Word Root (core body part or organ), and a Suffix (ending: condition, test, or procedure). Reading from the suffix back to the prefix often reveals the meaning.',
+      'High-Yield Prefixes:\n• Brady- (slow) vs. Tachy- (fast) — e.g., bradycardia = slow heart rate.\n• Hyper- (high/excessive) vs. Hypo- (low/deficient) — e.g., hypertension = high blood pressure.\n• Dys- (difficult/painful/abnormal) — e.g., dyspnea = difficulty breathing.\n• Peri- (around), Endo- (inside), Sub- (under).',
+      'Common Organ Word Roots:\n• Cardi/o (heart), Pulmon/o or Pneum/o (lungs), Neur/o (nerves/brain), Nephr/o or Ren/o (kidney), Hepat/o (liver), Gastr/o (stomach), Hemat/o (blood), Derm/a (skin).',
+      'Common Suffixes:\n• -itis (inflammation, e.g., appendicitis)\n• -ectomy (surgical removal, e.g., appendectomy)\n• -oscopy (visual examination with a scope, e.g., endoscopy)\n• -graphy / -gram (imaging or recording, e.g., electrocardiogram / ECG)\n• -pathy (disease condition, e.g., neuropathy)\n• -emia (blood condition, e.g., anemia).',
+      'Study Tip for Students & Learners: When you encounter an unfamiliar medical term or procedure name, split it into prefix + root + suffix, and ask Healthcare AI anytime to break down a specific term in plain English!',
+    ].join('\n\n'),
+  },
+];
