@@ -251,6 +251,10 @@ MediConnect aims to contribute to a more accessible and connected healthcare eco
 
 MediConnect is a technology demonstration project. It is not a substitute for professional medical advice, diagnosis, or treatment. Emergency information and healthcare listings must be independently verified before real-world use.
 
+what is mediconnect? how it will work.
+[![Architecture diagram of rohithranp-collab/mediconnect](https://gitdiagram.com/rohithranp-collab/mediconnect/diagram.png)](https://gitdiagram.com/rohithranp-collab/mediconnect?utm_source=readme&utm_medium=picture)
+<img width="12026" height="6944" alt="diagram" src="https://github.com/user-attachments/assets/26e80163-cf82-451d-9590-15b012a31ce5" />
+
 ## 📄 License
 
 This project is developed for educational and hackathon purposes.
